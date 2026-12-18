@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="task3.css">
+</head>
+<body class="register-page">
+
+  <h1 class="reg-title">Student Registration</h1>
+
+  <fieldset>
+    <legend>Registration Form</legend>
+
+    <form action="#" method="post">
+      <img src="photo_2026-12-18_18-12-36.jpg" alt="photo personal" class="personal">
+
+      <label for="fullname">Full Name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+      <label for="age">Age:</label>
+      <input type="number" id="age" name="age" min="1" max="120">
+
+      <label for="birth">Birth Date:</label>
+      <input type="date" id="birth" name="birth">
+
+      <label for="phone">Phone:</label>
+      <input type="tel" id="phone" name="phone" placeholder="Enter phone number">
+
+      <div class="group-title">Gender:</div>
+      <div class="inline-group">
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+      </div>
+
+      <div class="group-title">Skills:</div>
+      <div class="inline-group">
+        <input type="checkbox" id="html" name="skills" value="html">
+        <label for="html">HTML</label>
+        <input type="checkbox" id="css" name="skills" value="css">
+        <label for="css">CSS</label>
+        <input type="checkbox" id="js" name="skills" value="js">
+        <label for="js">JavaScript</label>
+      </div>
+
+      <label for="cv">Upload CV:</label>
+      <input type="file" id="cv" name="cv">
+
+      <div class="buttons">
+        <button type="submit" class="btn-submit">Register</button>
+        <button type="reset" class="btn-clear">Clear</button>
+      </div>
+    </form>
+  </fieldset>
+
+  <hr>
+  <p class="footer-bar">Thank You For Visiting My Website!</p>
+  <p class="footer-text">Created by saif | 2026</p>
+
+</body>
+</html>

@@ -1,0 +1,222 @@
+body {
+  font-family: "Times New Roman", serif;
+  background-color: #eef1f6;
+  color: #1f2a3a;
+  margin: 0;
+  padding: 8px 12px;
+  font-size: 14px;
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  color: #1b365d;
+  font-size: 19px;
+  margin: 18px 0 8px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #9aa2ab;
+  margin: 12px 0;
+}
+
+a {
+  color: #2f5fe3;
+}
+
+.main-header {
+  background-color: #17375e;
+  color: #ffffff;
+  text-align: center;
+  margin: 0;
+  padding: 2px 0;
+  font-size: 28px;
+}
+
+.subtitle {
+  text-align: center;
+  margin: 14px 0 10px;
+  font-size: 13px;
+}
+
+
+.name {
+  color: #2f5fe3;
+  font-weight: bold;
+}
+
+.green-link {
+  color: #1e8a2e;
+}
+
+mark {
+  background-color: #ffff00;
+  color: #000;
+}
+
+small {
+  font-size: 11px;
+}
+
+pre.info {
+  background-color: #9aa2ab;
+  color: #2b3340;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  margin: 0;
+  padding: 2px 4px;
+}
+
+
+ol.activities,
+ul.hobbies {
+  background-color: #9aa2ab;
+  color: #2b3340;
+  margin: 0;
+  padding: 2px 0 2px 36px;
+}
+
+
+dl.skills {
+  background-color: #e2e8f0;
+  margin: 0;
+  padding: 2px 0;
+}
+
+dl.skills dt {
+  font-weight: bold;
+  color: #2f5fe3;
+}
+
+dl.skills dd {
+  margin-left: 30px;
+}
+
+
+.links {
+  text-align: center;
+}
+
+.links p {
+  margin: 14px 0;
+}
+
+.links a {
+  color: #ffffff;
+  padding: 0 3px;
+  font-size: 12px;
+}
+
+.btn-google { background-color: #2f6fe8; }
+.btn-youtube { background-color: #d62828; }
+.btn-register { background-color: #1e7a3c; }
+
+
+body.register-page {
+  background-color: #ffffff;
+}
+
+.reg-title {
+  color: #8e44ad;
+  font-size: 28px;
+  margin: 4px 0 18px;
+  text-shadow: 1px 1px 2px #6c3483;
+}
+
+fieldset {
+  background-color: #bcc9d4;
+  border: 1px solid #d5dde4;
+  padding: 10px 0 12px;
+  margin: 0 4px;
+}
+
+legend {
+  color: #1b365d;
+  font-size: 20px;
+  padding: 0 2px;
+}
+
+form {
+  text-align: center;
+}
+
+.personal {
+  display: block;
+  margin: 0 auto 10px;
+  width: 123px;
+  height: 123px;
+  background-color: #ffffff;
+}
+
+form label {
+  display: block;
+  font-weight: bold;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="password"],
+form input[type="tel"] {
+  width: 115px;
+  font-size: 10px;
+  padding: 1px 2px;
+  border: 1px solid #767676;
+}
+
+form input[type="number"] {
+  width: 40px;
+  border: 1px solid #767676;
+}
+
+.inline-group {
+  font-size: 12px;
+}
+
+.inline-group label {
+  display: inline;
+  font-weight: normal;
+  margin: 0;
+}
+
+.group-title {
+  font-weight: bold;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.buttons {
+  margin-top: 12px;
+}
+
+.buttons button {
+  color: #ffffff;
+  border: none;
+  font-weight: bold;
+  font-size: 12px;
+  padding: 2px 5px;
+  cursor: pointer;
+}
+
+.btn-submit { background-color: #2f6fe8; }
+.btn-clear { background-color: #5f6f82; }
+
+.footer-bar {
+  background-color: #17375e;
+  color: #ffffff;
+  text-align: center;
+  font-size: 13px;
+  font-weight: bold;
+  margin: 0 4px;
+  padding: 1px 0;
+}
+
+.footer-text {
+  text-align: center;
+  font-size: 12px;
+  margin: 12px 0;
+}
